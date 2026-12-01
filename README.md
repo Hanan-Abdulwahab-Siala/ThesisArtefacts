@@ -153,6 +153,12 @@ For the full-model versions, the fine-tuned model is loaded directly from Huggin
 
 ---
 
+### Thesis
+
+📖 Read my thesis [here](https://kclpure.kcl.ac.uk/portal/en/persons/hanan-siala/).
+
+---
+
 ### Gradio Interface
 
 For users who prefer a graphical interface, a Gradio-based interface is also available in the related GitHub repository, [LLM4Models](https://github.com/Hanan-Abdulwahab-Siala/LLM4Models).
